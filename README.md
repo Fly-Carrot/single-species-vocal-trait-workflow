@@ -89,4 +89,4 @@ The manuscript-aligned public tables are maintained in [Fly-Carrot/JAPPL-2026-01
 
 ## Use and Citation
 
-The code is released under the MIT License. The demo audio is a project-provided teaching sample from the companion data repository. Please cite the associated article and the archived repository release when they become available.
+The code is released under [MITNC-1.1](LICENSE). The demo audio is a project-provided teaching sample from the companion data repository. Please cite the associated article and the archived repository release when they become available.
